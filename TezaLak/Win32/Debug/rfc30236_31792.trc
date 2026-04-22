@@ -1,0 +1,36 @@
+
+**** Trace file opened at 20230714 073805 Srednjeevropski poletni èas  , by SAPLak
+**** Versions SAP-REL 720,0,119 RFC-VER nU 3  MT-SL
+
+
+>>> RfcOpenEx ...
+ Got following connect_param string: 
+   USER=QMSPOTS_RFC CLIENT=101 LANG=sl PASSWD=******* SYSNR=10 ASHOST=sape4p.blanc-fischer.com ICCE=1 GETSSO2=1 PCS=1 
+<<< RfcOpenEx failed
+
+>TS> Fri Jul 14 07:38:12 2023
+Error in program 'SAPLak': ======> SAP_CMINIT3 : rc=20 > Connect to SAP gateway failed
+Connect_PM  GWHOST=sape4p.blanc-fischer.com, GWSERV=sapgw10, SYSNR=10
+
+LOCATION    CPIC (TCP/IP) on local host
+ERROR       hostname 'sape4p.blanc-fischer.com' unknown
+TIME        Fri Jul 14 07:38:12 2023
+RELEASE     720
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -2
+MODULE      nixxhl.cpp
+LINE        193
+DETAIL      NiHLGetNodeAddr: hostname cached as unknown
+COUNTER     2
+
+
+**** Trace file opened at 20230714 073812 Srednjeevropski poletni èas  , by SAPLak
+**** Versions SAP-REL 720,0,119 RFC-VER nU 3  MT-SL
+
+
+>>> RfcOpenEx ...
+ Got following connect_param string: 
+   USER=QMSPOTS_RFC CLIENT=101 LANG=sl PASSWD=******* SYSNR=10 ASHOST=sape4p.blanc-fischer.com ICCE=1 GETSSO2=1 PCS=1 
+<<< RfcOpenEx failed
+

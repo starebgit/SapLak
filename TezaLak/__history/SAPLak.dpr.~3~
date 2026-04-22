@@ -1,0 +1,16 @@
+program SAPLak;
+
+uses
+  Vcl.Forms,
+  zacetek in 'zacetek.pas' {Fzacetek},
+  lak in 'lak.pas' {Flak};
+
+{$R *.res}
+
+begin
+  Application.Initialize;
+  Application.MainFormOnTaskbar := True;
+  Application.CreateForm(TFzacetek, Fzacetek);
+  Application.CreateForm(TFlak, Flak);
+  Application.Run;
+end.

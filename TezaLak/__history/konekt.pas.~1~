@@ -1,0 +1,25 @@
+unit konekt;
+
+interface
+
+uses
+  Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants, System.Classes, Vcl.Graphics,
+  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, Data.DB, Data.Win.ADODB;
+
+type
+  TFkonekt = class(TForm)
+    ADOConnection1: TADOConnection;
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  Fkonekt: TFkonekt;
+
+implementation
+
+{$R *.dfm}
+
+end.

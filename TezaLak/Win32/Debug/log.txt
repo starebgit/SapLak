@@ -1,0 +1,1438 @@
+1.7.2020 17:21:21   EDatabaseError / Ni mogoèe najti vrstice, ki naj bi se posodobila. Morda so bile nekatere vrednosti spremenjene, odkar je bila zadnjiè prebrana
+17.7.2020 14:23:46   EDatabaseError / Ni mogoèe najti vrstice, ki naj bi se posodobila. Morda so bile nekatere vrednosti spremenjene, odkar je bila zadnjiè prebrana
+21.8.2020 13:36:26   EDatabaseError / Ni mogoèe najti vrstice, ki naj bi se posodobila. Morda so bile nekatere vrednosti spremenjene, odkar je bila zadnjiè prebrana
+11.1.2021 13:04:12   EDatabaseError / Ni mogoèe najti vrstice, ki naj bi se posodobila. Morda so bile nekatere vrednosti spremenjene, odkar je bila zadnjiè prebrana
+10.3.2022 10:06:59   EDatabaseError / Ni mogoèe najti vrstice, ki naj bi se posodobila. Morda so bile nekatere vrednosti spremenjene, odkar je bila zadnjiè prebrana
+10.3.2022 10:09:09   EDatabaseError / Ni mogoèe najti vrstice, ki naj bi se posodobila. Morda so bile nekatere vrednosti spremenjene, odkar je bila zadnjiè prebrana
+14.3.2022 10:28:23   EDatabaseError / Ni mogoèe najti vrstice, ki naj bi se posodobila. Morda so bile nekatere vrednosti spremenjene, odkar je bila zadnjiè prebrana
+
+
+13.6.2023 9:53:48   12.08353.015/00 nisem našel k sarže
+13.6.2023 9:53:48   ni bilo šarže
+13.6.2023 9:53:48   12.08353.015/00 nisem našel k sarže
+13.6.2023 9:53:48   ni bilo šarže
+13.6.2023 9:53:57   12.08353.015/00 nisem našel k sarže
+13.6.2023 9:53:57   ni bilo šarže
+13.6.2023 9:54:41   12.08353.015/00 nisem našel k sarže
+13.6.2023 9:54:41   ni bilo šarže
+13.6.2023 9:55:05   12.08353.015/00 nisem našel k sarže
+13.6.2023 9:55:05   ni bilo šarže
+13.6.2023 9:56:17   12.08353.015/00 nisem našel k sarže
+13.6.2023 9:56:17   ni bilo šarže
+13.6.2023 9:56:36   12.08353.015/00 nisem našel k sarže
+13.6.2023 9:56:36   ni bilo šarže
+13.6.2023 10:11:48   12.08353.015/00 ni bilo šarže
+13.6.2023 10:11:49   12.08353.015/00 ni bilo šarže
+13.6.2023 10:11:49   12.08353.015/00 ni bilo šarže
+13.6.2023 10:11:50   12.08353.015/00 ni bilo šarže
+13.6.2023 10:11:50   12.08353.015/00 ni bilo šarže
+13.6.2023 10:11:51   12.08353.015/00 ni bilo šarže
+13.6.2023 10:11:51   12.08353.015/00 ni bilo šarže
+3.7.2023 7:17:40   nisem mogel zapisati
+3.7.2023 7:18:14   nisem mogel zapisati
+24.7.2023 12:51:03   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:04   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:04   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:05   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:08   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:09   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:09   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:09   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:10   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:11   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:11   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:11   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:12   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:12   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:13   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:13   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:13   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:14   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:15   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:15   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:16   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:16   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:17   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:17   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:17   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:18   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:18   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:19   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:20   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:20   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:21   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:21   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:22   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:22   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:23   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:23   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:24   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:24   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:25   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:25   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:26   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:27   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:28   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:28   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:29   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:29   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:30   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:30   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:31   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:31   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:32   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:32   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:33   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:33   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:34   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:34   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:35   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:35   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:36   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:36   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:37   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:38   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:38   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:39   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:40   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:41   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:42   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:42   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:43   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:43   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:44   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:44   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:45   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:45   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:46   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:46   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:47   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:47   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:47   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:48   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:48   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:49   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:49   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:50   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:51   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:51   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:51   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:52   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:52   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:52   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:53   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:53   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:54   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:54   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:55   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:55   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:56   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:56   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:57   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:57   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:58   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:58   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:59   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:59   12.08353.017/00 ni bilo šarže
+24.7.2023 12:51:59   12.08353.017/00 ni bilo šarže
+24.7.2023 12:52:00   12.08353.017/00 ni bilo šarže
+24.7.2023 12:52:00   12.08353.017/00 ni bilo šarže
+24.7.2023 12:52:01   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:44   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:44   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:45   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:45   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:45   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:46   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:46   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:46   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:47   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:47   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:47   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:48   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:48   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:49   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:49   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:49   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:49   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:50   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:50   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:50   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:51   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:51   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:51   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:52   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:52   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:53   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:53   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:53   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:53   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:54   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:54   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:55   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:55   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:55   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:56   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:56   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:56   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:57   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:57   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:57   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:58   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:58   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:58   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:59   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:59   12.08353.017/00 ni bilo šarže
+26.7.2023 11:38:59   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:00   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:00   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:00   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:01   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:01   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:02   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:02   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:02   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:03   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:03   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:03   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:04   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:04   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:04   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:05   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:05   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:05   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:06   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:06   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:07   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:07   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:07   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:08   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:08   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:09   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:09   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:11   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:11   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:11   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:12   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:12   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:12   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:13   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:13   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:14   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:14   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:14   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:15   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:15   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:16   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:16   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:16   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:17   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:17   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:17   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:18   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:18   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:18   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:19   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:19   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:20   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:20   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:20   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:21   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:21   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:21   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:22   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:22   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:22   12.08353.017/00 ni bilo šarže
+26.7.2023 11:39:23   12.08353.017/00 ni bilo šarže
+30.11.2023 8:43:03   nisem mogel zapisati
+30.11.2023 8:43:04   000018.0.000/00 ni bilo šarže
+30.11.2023 8:43:04   000018.0.000/00 ni bilo šarže
+30.11.2023 8:43:05   000018.0.000/00 ni bilo šarže
+30.11.2023 8:43:06   000018.0.000/00 ni bilo šarže
+30.11.2023 8:43:07   000018.0.000/00 ni bilo šarže
+30.11.2023 8:43:07   000018.0.000/00 ni bilo šarže
+30.11.2023 8:43:08   000018.0.000/00 ni bilo šarže
+30.11.2023 8:43:10   000018.0.000/00 ni bilo šarže
+30.11.2023 8:43:10   12.08353.013/00 ni bilo šarže
+30.11.2023 9:19:23   nisem mogel zapisati
+30.11.2023 9:19:23   12.08353.013/00 ni bilo šarže
+30.11.2023 10:01:24   nisem mogel zapisati
+8.1.2024 7:00:02   12.08353.013/00 ni bilo šarže
+8.1.2024 7:07:37   12.08353.013/00 ni bilo šarže
+8.1.2024 7:07:56   12.08353.013/00 ni bilo šarže
+8.1.2024 7:09:11   12.08353.013/00 ni bilo šarže
+8.1.2024 7:10:03   12.08353.013/00 ni bilo šarže
+8.1.2024 7:12:51   12.08353.013/00 ni bilo šarže
+8.1.2024 7:14:18   12.08353.013/00 ni bilo šarže
+8.1.2024 7:42:02   12.08353.013/00 ni bilo šarže
+8.1.2024 7:42:39   12.08353.013/00 ni bilo šarže
+8.1.2024 7:46:39   12.08353.013/00 ni bilo šarže
+8.1.2024 7:46:49   0012.142.112/00 ni bilo šarže
+8.1.2024 8:03:44   nisem mogel zapisati
+8.1.2024 8:03:47   nisem mogel zapisati
+8.1.2024 8:03:50   nisem mogel zapisati
+8.1.2024 8:03:55   nisem mogel zapisati
+8.1.2024 8:03:58   nisem mogel zapisati
+8.1.2024 8:04:00   nisem mogel zapisati
+8.1.2024 8:04:03   nisem mogel zapisati
+8.1.2024 8:04:06   nisem mogel zapisati
+8.1.2024 8:04:09   nisem mogel zapisati
+8.1.2024 8:04:13   nisem mogel zapisati
+8.1.2024 8:04:16   nisem mogel zapisati
+8.1.2024 8:04:21   nisem mogel zapisati
+8.1.2024 8:04:23   nisem mogel zapisati
+8.1.2024 8:04:26   nisem mogel zapisati
+8.1.2024 8:04:28   nisem mogel zapisati
+8.1.2024 8:04:35   nisem mogel zapisati
+8.1.2024 8:04:38   nisem mogel zapisati
+8.1.2024 8:04:43   nisem mogel zapisati
+8.1.2024 8:04:47   nisem mogel zapisati
+8.1.2024 8:04:53   nisem mogel zapisati
+8.1.2024 8:04:57   nisem mogel zapisati
+8.1.2024 8:05:00   nisem mogel zapisati
+8.1.2024 8:05:04   nisem mogel zapisati
+8.1.2024 8:05:08   nisem mogel zapisati
+8.1.2024 8:05:13   nisem mogel zapisati
+8.1.2024 8:05:16   nisem mogel zapisati
+8.1.2024 8:05:23   nisem mogel zapisati
+8.1.2024 8:05:27   nisem mogel zapisati
+8.1.2024 8:05:35   nisem mogel zapisati
+8.1.2024 8:05:38   nisem mogel zapisati
+8.1.2024 8:05:44   nisem mogel zapisati
+8.1.2024 8:05:49   nisem mogel zapisati
+8.1.2024 8:05:52   nisem mogel zapisati
+8.1.2024 8:05:56   nisem mogel zapisati
+8.1.2024 8:06:01   nisem mogel zapisati
+8.1.2024 8:06:06   nisem mogel zapisati
+8.1.2024 8:06:08   nisem mogel zapisati
+8.1.2024 8:06:14   nisem mogel zapisati
+8.1.2024 8:06:21   nisem mogel zapisati
+8.1.2024 8:06:26   nisem mogel zapisati
+8.1.2024 8:06:29   nisem mogel zapisati
+8.1.2024 8:06:34   nisem mogel zapisati
+8.1.2024 8:06:37   nisem mogel zapisati
+8.1.2024 8:06:40   nisem mogel zapisati
+8.1.2024 8:06:46   nisem mogel zapisati
+8.1.2024 8:06:48   nisem mogel zapisati
+8.1.2024 8:06:54   nisem mogel zapisati
+8.1.2024 8:06:59   nisem mogel zapisati
+8.1.2024 8:07:00   nisem mogel zapisati
+8.1.2024 8:07:07   nisem mogel zapisati
+8.1.2024 8:07:12   nisem mogel zapisati
+8.1.2024 8:08:10   nisem mogel zapisati
+8.1.2024 8:08:13   nisem mogel zapisati
+8.1.2024 8:08:16   nisem mogel zapisati
+8.1.2024 8:08:19   nisem mogel zapisati
+8.1.2024 8:08:22   nisem mogel zapisati
+8.1.2024 8:08:25   nisem mogel zapisati
+8.1.2024 8:08:28   nisem mogel zapisati
+8.1.2024 8:08:34   nisem mogel zapisati
+8.1.2024 8:08:42   nisem mogel zapisati
+8.1.2024 8:08:44   nisem mogel zapisati
+8.1.2024 8:08:53   nisem mogel zapisati
+8.1.2024 8:08:58   nisem mogel zapisati
+8.1.2024 8:09:04   nisem mogel zapisati
+8.1.2024 8:09:11   nisem mogel zapisati
+8.1.2024 8:09:12   nisem mogel zapisati
+8.1.2024 8:09:17   nisem mogel zapisati
+8.1.2024 8:09:22   nisem mogel zapisati
+8.1.2024 8:09:24   nisem mogel zapisati
+8.1.2024 8:09:29   nisem mogel zapisati
+8.1.2024 8:09:34   nisem mogel zapisati
+8.1.2024 8:09:40   nisem mogel zapisati
+8.1.2024 8:09:47   nisem mogel zapisati
+8.1.2024 8:09:50   nisem mogel zapisati
+8.1.2024 8:09:57   nisem mogel zapisati
+8.1.2024 8:10:02   nisem mogel zapisati
+8.1.2024 8:10:07   nisem mogel zapisati
+8.1.2024 8:10:12   nisem mogel zapisati
+8.1.2024 8:10:16   nisem mogel zapisati
+8.1.2024 8:10:23   nisem mogel zapisati
+8.1.2024 8:10:31   nisem mogel zapisati
+8.1.2024 8:10:38   nisem mogel zapisati
+8.1.2024 8:11:17   nisem mogel zapisati
+8.1.2024 8:11:35   nisem mogel zapisati
+8.1.2024 8:11:53   nisem mogel zapisati
+8.1.2024 8:12:10   nisem mogel zapisati
+8.1.2024 8:12:13   nisem mogel zapisati
+8.1.2024 8:12:18   nisem mogel zapisati
+8.1.2024 8:12:25   nisem mogel zapisati
+8.1.2024 8:12:34   nisem mogel zapisati
+8.1.2024 8:12:38   nisem mogel zapisati
+8.1.2024 8:12:45   nisem mogel zapisati
+8.1.2024 8:12:55   nisem mogel zapisati
+8.1.2024 8:13:01   nisem mogel zapisati
+8.1.2024 8:16:05   nisem mogel zapisati
+8.1.2024 8:16:19   nisem mogel zapisati
+8.1.2024 8:16:26   nisem mogel zapisati
+8.1.2024 8:16:32   nisem mogel zapisati
+8.1.2024 8:16:38   nisem mogel zapisati
+8.1.2024 8:16:44   nisem mogel zapisati
+8.1.2024 8:16:45   nisem mogel zapisati
+8.1.2024 8:16:52   nisem mogel zapisati
+8.1.2024 8:16:58   nisem mogel zapisati
+8.1.2024 8:17:03   nisem mogel zapisati
+8.1.2024 8:17:10   nisem mogel zapisati
+8.1.2024 8:17:15   nisem mogel zapisati
+8.1.2024 8:17:21   nisem mogel zapisati
+8.1.2024 8:17:24   nisem mogel zapisati
+8.1.2024 8:17:31   nisem mogel zapisati
+8.1.2024 8:17:39   nisem mogel zapisati
+8.1.2024 8:17:43   nisem mogel zapisati
+8.1.2024 8:17:47   nisem mogel zapisati
+8.1.2024 8:17:57   nisem mogel zapisati
+8.1.2024 8:18:13   nisem mogel zapisati
+8.1.2024 8:18:27   nisem mogel zapisati
+8.1.2024 8:18:37   nisem mogel zapisati
+8.1.2024 8:18:43   nisem mogel zapisati
+8.1.2024 8:18:46   nisem mogel zapisati
+8.1.2024 8:18:50   nisem mogel zapisati
+8.1.2024 8:18:55   nisem mogel zapisati
+8.1.2024 8:18:57   nisem mogel zapisati
+8.1.2024 8:19:02   nisem mogel zapisati
+8.1.2024 8:19:05   nisem mogel zapisati
+8.1.2024 8:19:11   nisem mogel zapisati
+8.1.2024 8:19:15   nisem mogel zapisati
+8.1.2024 8:19:33   nisem mogel zapisati
+8.1.2024 8:19:38   nisem mogel zapisati
+8.1.2024 8:19:42   nisem mogel zapisati
+8.1.2024 8:19:46   nisem mogel zapisati
+8.1.2024 8:19:50   nisem mogel zapisati
+8.1.2024 8:19:54   nisem mogel zapisati
+8.1.2024 8:19:56   nisem mogel zapisati
+8.1.2024 8:20:00   nisem mogel zapisati
+8.1.2024 8:20:04   nisem mogel zapisati
+8.1.2024 8:20:10   nisem mogel zapisati
+8.1.2024 8:20:15   nisem mogel zapisati
+8.1.2024 8:20:18   nisem mogel zapisati
+8.1.2024 8:20:22   nisem mogel zapisati
+8.1.2024 8:20:27   nisem mogel zapisati
+8.1.2024 8:20:31   nisem mogel zapisati
+8.1.2024 8:20:38   nisem mogel zapisati
+8.1.2024 8:20:42   nisem mogel zapisati
+8.1.2024 8:45:17   nisem mogel zapisati
+8.1.2024 8:45:19   nisem mogel zapisati
+8.1.2024 8:45:30   nisem mogel zapisati
+8.1.2024 8:45:43   nisem mogel zapisati
+8.1.2024 8:45:46   nisem mogel zapisati
+8.1.2024 8:45:57   nisem mogel zapisati
+8.1.2024 8:46:08   nisem mogel zapisati
+8.1.2024 8:46:15   nisem mogel zapisati
+8.1.2024 8:46:25   nisem mogel zapisati
+8.1.2024 8:46:34   nisem mogel zapisati
+8.1.2024 8:46:45   nisem mogel zapisati
+8.1.2024 8:46:57   nisem mogel zapisati
+8.1.2024 8:47:05   nisem mogel zapisati
+8.1.2024 8:47:12   nisem mogel zapisati
+8.1.2024 8:47:21   nisem mogel zapisati
+8.1.2024 8:47:38   nisem mogel zapisati
+8.1.2024 8:47:51   nisem mogel zapisati
+8.1.2024 8:48:02   nisem mogel zapisati
+8.1.2024 8:48:11   nisem mogel zapisati
+8.1.2024 8:48:23   nisem mogel zapisati
+8.1.2024 8:48:32   nisem mogel zapisati
+8.1.2024 8:48:43   nisem mogel zapisati
+8.1.2024 8:48:46   nisem mogel zapisati
+8.1.2024 8:48:53   nisem mogel zapisati
+8.1.2024 8:49:00   nisem mogel zapisati
+8.1.2024 8:49:03   nisem mogel zapisati
+8.1.2024 8:50:53   nisem mogel zapisati
+8.1.2024 8:51:00   nisem mogel zapisati
+8.1.2024 8:51:03   nisem mogel zapisati
+8.1.2024 8:51:12   nisem mogel zapisati
+8.1.2024 8:51:18   nisem mogel zapisati
+8.1.2024 8:51:31   nisem mogel zapisati
+8.1.2024 8:51:39   nisem mogel zapisati
+8.1.2024 8:51:53   nisem mogel zapisati
+8.1.2024 8:52:02   nisem mogel zapisati
+8.1.2024 8:52:12   nisem mogel zapisati
+8.1.2024 8:52:20   nisem mogel zapisati
+8.1.2024 8:52:31   nisem mogel zapisati
+8.1.2024 8:52:42   nisem mogel zapisati
+8.1.2024 8:52:45   nisem mogel zapisati
+8.1.2024 8:52:58   nisem mogel zapisati
+8.1.2024 8:53:10   nisem mogel zapisati
+8.1.2024 8:53:19   nisem mogel zapisati
+8.1.2024 8:53:26   nisem mogel zapisati
+8.1.2024 8:53:42   nisem mogel zapisati
+8.1.2024 8:53:50   nisem mogel zapisati
+8.1.2024 8:53:55   nisem mogel zapisati
+8.1.2024 8:54:56   nisem mogel zapisati
+8.1.2024 8:55:06   nisem mogel zapisati
+8.1.2024 8:55:14   nisem mogel zapisati
+8.1.2024 8:55:19   nisem mogel zapisati
+8.1.2024 8:56:07   nisem mogel zapisati
+8.1.2024 8:56:17   nisem mogel zapisati
+8.1.2024 8:56:20   nisem mogel zapisati
+8.1.2024 8:56:31   nisem mogel zapisati
+8.1.2024 8:56:44   nisem mogel zapisati
+8.1.2024 8:56:55   nisem mogel zapisati
+8.1.2024 8:57:07   nisem mogel zapisati
+8.1.2024 8:57:14   nisem mogel zapisati
+8.1.2024 8:57:21   nisem mogel zapisati
+8.1.2024 8:57:23   nisem mogel zapisati
+8.1.2024 8:57:36   nisem mogel zapisati
+8.1.2024 8:57:40   nisem mogel zapisati
+8.1.2024 8:57:47   nisem mogel zapisati
+8.1.2024 8:57:54   nisem mogel zapisati
+8.1.2024 8:58:00   nisem mogel zapisati
+8.1.2024 8:58:02   nisem mogel zapisati
+8.1.2024 8:58:10   nisem mogel zapisati
+8.1.2024 8:58:15   nisem mogel zapisati
+8.1.2024 8:58:19   nisem mogel zapisati
+8.1.2024 8:58:24   nisem mogel zapisati
+8.1.2024 8:58:40   nisem mogel zapisati
+8.1.2024 8:58:48   nisem mogel zapisati
+8.1.2024 8:58:51   nisem mogel zapisati
+8.1.2024 8:59:02   nisem mogel zapisati
+8.1.2024 8:59:09   nisem mogel zapisati
+8.1.2024 8:59:16   nisem mogel zapisati
+8.1.2024 8:59:26   nisem mogel zapisati
+8.1.2024 8:59:33   nisem mogel zapisati
+8.1.2024 8:59:40   nisem mogel zapisati
+8.1.2024 8:59:52   nisem mogel zapisati
+8.1.2024 9:00:10   nisem mogel zapisati
+8.1.2024 9:00:24   nisem mogel zapisati
+8.1.2024 9:00:36   nisem mogel zapisati
+8.1.2024 9:00:39   nisem mogel zapisati
+8.1.2024 9:00:48   nisem mogel zapisati
+8.1.2024 9:00:54   nisem mogel zapisati
+8.1.2024 9:01:02   nisem mogel zapisati
+8.1.2024 9:01:10   nisem mogel zapisati
+8.1.2024 9:01:16   nisem mogel zapisati
+8.1.2024 9:01:23   nisem mogel zapisati
+8.1.2024 9:01:29   nisem mogel zapisati
+8.1.2024 9:01:34   nisem mogel zapisati
+8.1.2024 9:01:37   nisem mogel zapisati
+8.1.2024 9:01:39   nisem mogel zapisati
+8.1.2024 9:01:43   nisem mogel zapisati
+8.1.2024 9:01:47   nisem mogel zapisati
+8.1.2024 9:01:49   nisem mogel zapisati
+8.1.2024 9:01:57   nisem mogel zapisati
+8.1.2024 9:02:00   nisem mogel zapisati
+8.1.2024 9:02:04   nisem mogel zapisati
+8.1.2024 9:02:07   nisem mogel zapisati
+8.1.2024 9:02:09   nisem mogel zapisati
+8.1.2024 9:02:13   nisem mogel zapisati
+8.1.2024 9:02:19   nisem mogel zapisati
+8.1.2024 9:02:21   nisem mogel zapisati
+8.1.2024 9:02:26   nisem mogel zapisati
+8.1.2024 9:02:33   nisem mogel zapisati
+8.1.2024 9:02:38   nisem mogel zapisati
+8.1.2024 9:02:41   nisem mogel zapisati
+8.1.2024 9:02:45   nisem mogel zapisati
+8.1.2024 9:02:51   nisem mogel zapisati
+8.1.2024 9:02:53   nisem mogel zapisati
+8.1.2024 9:02:58   nisem mogel zapisati
+8.1.2024 9:03:00   nisem mogel zapisati
+8.1.2024 9:03:04   nisem mogel zapisati
+8.1.2024 9:03:12   nisem mogel zapisati
+8.1.2024 9:03:14   nisem mogel zapisati
+8.1.2024 9:03:16   nisem mogel zapisati
+8.1.2024 9:03:21   nisem mogel zapisati
+8.1.2024 9:03:23   nisem mogel zapisati
+8.1.2024 9:03:26   nisem mogel zapisati
+8.1.2024 9:03:27   nisem mogel zapisati
+8.1.2024 9:03:30   nisem mogel zapisati
+8.1.2024 9:03:37   nisem mogel zapisati
+8.1.2024 9:03:44   nisem mogel zapisati
+8.1.2024 9:03:49   nisem mogel zapisati
+8.1.2024 9:03:55   nisem mogel zapisati
+8.1.2024 9:04:00   nisem mogel zapisati
+8.1.2024 9:04:05   nisem mogel zapisati
+8.1.2024 9:04:09   nisem mogel zapisati
+8.1.2024 9:04:15   nisem mogel zapisati
+8.1.2024 9:04:19   nisem mogel zapisati
+8.1.2024 9:04:26   nisem mogel zapisati
+8.1.2024 9:04:31   nisem mogel zapisati
+8.1.2024 9:04:35   nisem mogel zapisati
+8.1.2024 9:04:43   nisem mogel zapisati
+8.1.2024 9:04:46   nisem mogel zapisati
+8.1.2024 9:04:52   nisem mogel zapisati
+8.1.2024 9:04:59   nisem mogel zapisati
+8.1.2024 9:05:04   nisem mogel zapisati
+8.1.2024 9:05:06   nisem mogel zapisati
+8.1.2024 9:05:14   nisem mogel zapisati
+8.1.2024 9:05:18   nisem mogel zapisati
+8.1.2024 9:05:24   nisem mogel zapisati
+8.1.2024 9:05:30   nisem mogel zapisati
+8.1.2024 9:05:35   nisem mogel zapisati
+8.1.2024 9:05:41   nisem mogel zapisati
+8.1.2024 9:05:46   nisem mogel zapisati
+8.1.2024 9:05:53   nisem mogel zapisati
+8.1.2024 9:05:54   nisem mogel zapisati
+8.1.2024 9:06:00   nisem mogel zapisati
+8.1.2024 9:06:06   nisem mogel zapisati
+8.1.2024 9:06:10   nisem mogel zapisati
+8.1.2024 9:06:13   nisem mogel zapisati
+8.1.2024 9:28:48   12.08353.013/00 ni bilo šarže
+8.1.2024 9:28:50   nisem mogel zapisati
+8.1.2024 9:28:51   nisem mogel zapisati
+8.1.2024 9:28:51   nisem mogel zapisati
+8.1.2024 9:28:52   nisem mogel zapisati
+8.1.2024 9:28:53   nisem mogel zapisati
+8.1.2024 9:28:54   nisem mogel zapisati
+8.1.2024 9:28:54   0012.142.112/00 ni bilo šarže
+8.1.2024 9:28:57   nisem mogel zapisati
+8.1.2024 9:28:58   nisem mogel zapisati
+8.1.2024 9:29:00   nisem mogel zapisati
+8.1.2024 9:29:01   nisem mogel zapisati
+8.1.2024 9:29:03   nisem mogel zapisati
+8.1.2024 9:29:05   nisem mogel zapisati
+8.1.2024 9:29:06   nisem mogel zapisati
+8.1.2024 9:29:08   nisem mogel zapisati
+8.1.2024 9:29:09   nisem mogel zapisati
+8.1.2024 9:29:11   nisem mogel zapisati
+8.1.2024 9:29:12   nisem mogel zapisati
+8.1.2024 9:29:14   nisem mogel zapisati
+8.1.2024 9:29:15   nisem mogel zapisati
+8.1.2024 9:29:17   nisem mogel zapisati
+8.1.2024 9:29:18   nisem mogel zapisati
+8.1.2024 9:29:20   nisem mogel zapisati
+8.1.2024 9:29:22   nisem mogel zapisati
+8.1.2024 9:29:23   nisem mogel zapisati
+8.1.2024 9:29:25   nisem mogel zapisati
+8.1.2024 9:29:26   nisem mogel zapisati
+8.1.2024 9:29:28   nisem mogel zapisati
+8.1.2024 9:29:29   nisem mogel zapisati
+8.1.2024 9:29:31   nisem mogel zapisati
+8.1.2024 9:29:32   nisem mogel zapisati
+8.1.2024 9:29:34   nisem mogel zapisati
+8.1.2024 9:29:35   nisem mogel zapisati
+8.1.2024 9:29:37   nisem mogel zapisati
+8.1.2024 9:29:39   nisem mogel zapisati
+8.1.2024 9:29:40   nisem mogel zapisati
+8.1.2024 9:29:42   nisem mogel zapisati
+8.1.2024 9:29:43   nisem mogel zapisati
+8.1.2024 9:29:45   nisem mogel zapisati
+8.1.2024 9:29:46   nisem mogel zapisati
+8.1.2024 9:29:48   nisem mogel zapisati
+8.1.2024 9:29:49   nisem mogel zapisati
+8.1.2024 9:29:51   nisem mogel zapisati
+8.1.2024 9:29:53   nisem mogel zapisati
+8.1.2024 9:29:54   nisem mogel zapisati
+8.1.2024 9:29:56   nisem mogel zapisati
+8.1.2024 9:29:57   nisem mogel zapisati
+8.1.2024 9:29:59   nisem mogel zapisati
+8.1.2024 9:30:01   nisem mogel zapisati
+8.1.2024 9:30:02   nisem mogel zapisati
+8.1.2024 9:30:04   nisem mogel zapisati
+8.1.2024 9:30:05   nisem mogel zapisati
+8.1.2024 9:30:07   nisem mogel zapisati
+8.1.2024 9:30:08   nisem mogel zapisati
+8.1.2024 9:30:10   nisem mogel zapisati
+8.1.2024 9:30:11   nisem mogel zapisati
+8.1.2024 9:30:13   nisem mogel zapisati
+8.1.2024 9:30:14   nisem mogel zapisati
+8.1.2024 9:30:16   nisem mogel zapisati
+8.1.2024 9:30:17   nisem mogel zapisati
+8.1.2024 9:30:19   nisem mogel zapisati
+8.1.2024 9:30:20   nisem mogel zapisati
+8.1.2024 9:30:22   nisem mogel zapisati
+8.1.2024 9:30:23   nisem mogel zapisati
+8.1.2024 9:30:25   nisem mogel zapisati
+8.1.2024 9:30:26   nisem mogel zapisati
+8.1.2024 9:30:28   nisem mogel zapisati
+8.1.2024 9:30:29   nisem mogel zapisati
+8.1.2024 9:30:31   nisem mogel zapisati
+8.1.2024 9:30:32   nisem mogel zapisati
+8.1.2024 9:30:34   nisem mogel zapisati
+8.1.2024 9:30:35   nisem mogel zapisati
+8.1.2024 9:30:37   nisem mogel zapisati
+8.1.2024 9:30:39   nisem mogel zapisati
+8.1.2024 9:30:40   nisem mogel zapisati
+8.1.2024 9:30:42   nisem mogel zapisati
+8.1.2024 9:30:44   nisem mogel zapisati
+8.1.2024 9:30:45   nisem mogel zapisati
+8.1.2024 9:30:47   nisem mogel zapisati
+8.1.2024 9:30:48   nisem mogel zapisati
+8.1.2024 9:30:50   nisem mogel zapisati
+8.1.2024 9:30:51   nisem mogel zapisati
+8.1.2024 9:30:53   nisem mogel zapisati
+8.1.2024 9:30:54   nisem mogel zapisati
+8.1.2024 9:30:56   nisem mogel zapisati
+8.1.2024 9:30:57   nisem mogel zapisati
+8.1.2024 9:30:59   nisem mogel zapisati
+8.1.2024 9:31:01   nisem mogel zapisati
+8.1.2024 9:31:02   nisem mogel zapisati
+8.1.2024 9:31:04   nisem mogel zapisati
+8.1.2024 9:31:05   nisem mogel zapisati
+8.1.2024 9:31:07   nisem mogel zapisati
+8.1.2024 9:31:08   nisem mogel zapisati
+8.1.2024 9:31:10   nisem mogel zapisati
+8.1.2024 9:31:12   nisem mogel zapisati
+8.1.2024 9:31:13   nisem mogel zapisati
+8.1.2024 9:31:15   nisem mogel zapisati
+8.1.2024 9:31:16   nisem mogel zapisati
+8.1.2024 9:31:18   nisem mogel zapisati
+8.1.2024 9:31:20   nisem mogel zapisati
+8.1.2024 9:31:21   nisem mogel zapisati
+8.1.2024 9:31:23   nisem mogel zapisati
+8.1.2024 9:31:24   nisem mogel zapisati
+8.1.2024 9:31:26   nisem mogel zapisati
+8.1.2024 9:31:27   nisem mogel zapisati
+8.1.2024 9:31:29   nisem mogel zapisati
+8.1.2024 9:31:30   nisem mogel zapisati
+8.1.2024 9:31:32   nisem mogel zapisati
+8.1.2024 9:31:33   nisem mogel zapisati
+8.1.2024 9:31:35   nisem mogel zapisati
+8.1.2024 9:31:37   nisem mogel zapisati
+8.1.2024 9:31:38   nisem mogel zapisati
+8.1.2024 9:31:40   nisem mogel zapisati
+8.1.2024 9:31:41   nisem mogel zapisati
+8.1.2024 9:31:43   nisem mogel zapisati
+8.1.2024 9:31:44   nisem mogel zapisati
+8.1.2024 9:31:46   nisem mogel zapisati
+8.1.2024 9:31:47   nisem mogel zapisati
+8.1.2024 9:31:49   nisem mogel zapisati
+8.1.2024 9:31:51   nisem mogel zapisati
+8.1.2024 9:31:52   nisem mogel zapisati
+8.1.2024 9:31:54   nisem mogel zapisati
+8.1.2024 9:31:55   nisem mogel zapisati
+8.1.2024 9:31:57   nisem mogel zapisati
+8.1.2024 9:31:58   nisem mogel zapisati
+8.1.2024 9:32:00   nisem mogel zapisati
+8.1.2024 9:32:05   nisem mogel zapisati
+8.1.2024 9:32:06   nisem mogel zapisati
+8.1.2024 9:32:08   nisem mogel zapisati
+8.1.2024 9:32:09   nisem mogel zapisati
+8.1.2024 9:32:11   nisem mogel zapisati
+8.1.2024 9:32:12   nisem mogel zapisati
+8.1.2024 9:32:14   nisem mogel zapisati
+8.1.2024 9:32:15   nisem mogel zapisati
+8.1.2024 9:32:17   nisem mogel zapisati
+8.1.2024 9:32:18   nisem mogel zapisati
+8.1.2024 9:32:20   nisem mogel zapisati
+8.1.2024 9:32:22   nisem mogel zapisati
+8.1.2024 9:32:24   nisem mogel zapisati
+8.1.2024 9:32:26   nisem mogel zapisati
+8.1.2024 9:32:27   nisem mogel zapisati
+8.1.2024 9:32:29   nisem mogel zapisati
+8.1.2024 9:32:30   nisem mogel zapisati
+8.1.2024 9:32:32   nisem mogel zapisati
+8.1.2024 9:32:33   nisem mogel zapisati
+8.1.2024 9:32:35   nisem mogel zapisati
+8.1.2024 9:32:36   nisem mogel zapisati
+8.1.2024 9:32:38   nisem mogel zapisati
+8.1.2024 9:32:39   nisem mogel zapisati
+8.1.2024 9:32:42   nisem mogel zapisati
+8.1.2024 9:32:44   nisem mogel zapisati
+8.1.2024 9:32:45   nisem mogel zapisati
+8.1.2024 9:32:47   nisem mogel zapisati
+8.1.2024 9:32:48   nisem mogel zapisati
+8.1.2024 9:32:50   nisem mogel zapisati
+8.1.2024 9:32:51   nisem mogel zapisati
+8.1.2024 9:32:53   nisem mogel zapisati
+8.1.2024 9:32:54   nisem mogel zapisati
+8.1.2024 9:32:56   nisem mogel zapisati
+8.1.2024 9:32:58   nisem mogel zapisati
+8.1.2024 9:32:59   nisem mogel zapisati
+8.1.2024 9:33:01   nisem mogel zapisati
+8.1.2024 9:33:02   nisem mogel zapisati
+8.1.2024 9:33:04   nisem mogel zapisati
+8.1.2024 9:33:05   nisem mogel zapisati
+8.1.2024 9:33:07   nisem mogel zapisati
+8.1.2024 9:33:08   nisem mogel zapisati
+8.1.2024 9:33:10   nisem mogel zapisati
+8.1.2024 9:33:12   nisem mogel zapisati
+8.1.2024 9:33:13   nisem mogel zapisati
+8.1.2024 9:33:15   nisem mogel zapisati
+8.1.2024 9:33:16   nisem mogel zapisati
+8.1.2024 9:33:18   nisem mogel zapisati
+8.1.2024 9:33:19   nisem mogel zapisati
+8.1.2024 9:33:21   nisem mogel zapisati
+8.1.2024 9:33:22   nisem mogel zapisati
+8.1.2024 9:33:24   nisem mogel zapisati
+8.1.2024 9:33:25   nisem mogel zapisati
+8.1.2024 9:33:27   nisem mogel zapisati
+8.1.2024 9:33:28   nisem mogel zapisati
+8.1.2024 9:33:30   nisem mogel zapisati
+8.1.2024 9:33:31   nisem mogel zapisati
+8.1.2024 9:33:33   nisem mogel zapisati
+8.1.2024 9:33:34   nisem mogel zapisati
+8.1.2024 9:33:36   nisem mogel zapisati
+8.1.2024 9:33:38   nisem mogel zapisati
+8.1.2024 9:33:39   nisem mogel zapisati
+8.1.2024 9:33:41   nisem mogel zapisati
+8.1.2024 9:33:43   nisem mogel zapisati
+8.1.2024 9:33:45   nisem mogel zapisati
+8.1.2024 9:33:46   nisem mogel zapisati
+8.1.2024 9:33:48   nisem mogel zapisati
+8.1.2024 9:33:49   nisem mogel zapisati
+8.1.2024 9:33:51   nisem mogel zapisati
+8.1.2024 9:33:52   nisem mogel zapisati
+8.1.2024 9:33:54   nisem mogel zapisati
+8.1.2024 9:33:56   nisem mogel zapisati
+8.1.2024 9:33:57   nisem mogel zapisati
+8.1.2024 9:33:59   nisem mogel zapisati
+8.1.2024 9:34:00   nisem mogel zapisati
+8.1.2024 9:34:02   nisem mogel zapisati
+8.1.2024 9:34:03   nisem mogel zapisati
+8.1.2024 9:34:05   nisem mogel zapisati
+8.1.2024 9:34:07   nisem mogel zapisati
+8.1.2024 9:34:08   nisem mogel zapisati
+8.1.2024 9:34:10   nisem mogel zapisati
+8.1.2024 9:34:11   nisem mogel zapisati
+8.1.2024 9:34:13   nisem mogel zapisati
+8.1.2024 9:34:15   nisem mogel zapisati
+8.1.2024 9:34:16   nisem mogel zapisati
+8.1.2024 9:34:18   nisem mogel zapisati
+8.1.2024 9:34:19   nisem mogel zapisati
+8.1.2024 9:34:21   nisem mogel zapisati
+8.1.2024 9:34:22   nisem mogel zapisati
+8.1.2024 9:34:24   nisem mogel zapisati
+8.1.2024 9:34:26   nisem mogel zapisati
+8.1.2024 9:34:27   nisem mogel zapisati
+8.1.2024 9:34:29   nisem mogel zapisati
+8.1.2024 9:34:30   nisem mogel zapisati
+8.1.2024 9:34:32   nisem mogel zapisati
+8.1.2024 9:34:34   nisem mogel zapisati
+8.1.2024 9:34:36   nisem mogel zapisati
+8.1.2024 9:34:37   nisem mogel zapisati
+8.1.2024 9:34:40   nisem mogel zapisati
+8.1.2024 9:34:41   nisem mogel zapisati
+8.1.2024 9:34:43   nisem mogel zapisati
+8.1.2024 9:34:45   nisem mogel zapisati
+8.1.2024 9:34:46   nisem mogel zapisati
+8.1.2024 9:34:48   nisem mogel zapisati
+8.1.2024 9:34:49   nisem mogel zapisati
+8.1.2024 9:34:51   nisem mogel zapisati
+8.1.2024 9:34:52   nisem mogel zapisati
+8.1.2024 9:34:54   nisem mogel zapisati
+8.1.2024 9:34:55   nisem mogel zapisati
+8.1.2024 9:34:57   nisem mogel zapisati
+8.1.2024 9:34:58   nisem mogel zapisati
+8.1.2024 9:35:00   nisem mogel zapisati
+8.1.2024 9:35:01   nisem mogel zapisati
+8.1.2024 9:35:03   nisem mogel zapisati
+8.1.2024 9:35:04   nisem mogel zapisati
+8.1.2024 9:35:06   nisem mogel zapisati
+8.1.2024 9:35:08   nisem mogel zapisati
+8.1.2024 9:35:09   nisem mogel zapisati
+8.1.2024 9:35:11   nisem mogel zapisati
+8.1.2024 9:35:12   nisem mogel zapisati
+8.1.2024 9:35:14   nisem mogel zapisati
+8.1.2024 9:35:15   nisem mogel zapisati
+8.1.2024 9:35:17   nisem mogel zapisati
+8.1.2024 9:35:18   nisem mogel zapisati
+8.1.2024 9:35:20   nisem mogel zapisati
+8.1.2024 9:35:22   nisem mogel zapisati
+8.1.2024 9:35:23   nisem mogel zapisati
+8.1.2024 9:35:25   nisem mogel zapisati
+8.1.2024 9:35:26   nisem mogel zapisati
+8.1.2024 9:35:28   nisem mogel zapisati
+8.1.2024 9:35:29   nisem mogel zapisati
+8.1.2024 9:35:31   nisem mogel zapisati
+8.1.2024 9:35:32   nisem mogel zapisati
+8.1.2024 9:35:34   nisem mogel zapisati
+8.1.2024 9:35:35   nisem mogel zapisati
+8.1.2024 9:35:37   nisem mogel zapisati
+8.1.2024 9:35:38   nisem mogel zapisati
+8.1.2024 9:35:40   nisem mogel zapisati
+8.1.2024 9:35:41   nisem mogel zapisati
+8.1.2024 9:35:43   nisem mogel zapisati
+8.1.2024 9:35:44   nisem mogel zapisati
+8.1.2024 9:35:46   nisem mogel zapisati
+8.1.2024 9:35:48   nisem mogel zapisati
+8.1.2024 9:35:49   nisem mogel zapisati
+8.1.2024 9:35:51   nisem mogel zapisati
+8.1.2024 9:35:52   nisem mogel zapisati
+8.1.2024 9:35:54   nisem mogel zapisati
+8.1.2024 9:35:55   nisem mogel zapisati
+8.1.2024 9:35:57   nisem mogel zapisati
+8.1.2024 9:35:58   nisem mogel zapisati
+8.1.2024 9:36:00   nisem mogel zapisati
+8.1.2024 9:36:01   nisem mogel zapisati
+8.1.2024 9:36:03   nisem mogel zapisati
+8.1.2024 9:36:05   nisem mogel zapisati
+8.1.2024 9:36:06   nisem mogel zapisati
+8.1.2024 9:36:08   nisem mogel zapisati
+8.1.2024 9:36:09   nisem mogel zapisati
+8.1.2024 9:36:11   nisem mogel zapisati
+8.1.2024 9:36:12   nisem mogel zapisati
+8.1.2024 9:36:14   nisem mogel zapisati
+8.1.2024 9:36:15   nisem mogel zapisati
+8.1.2024 9:36:17   nisem mogel zapisati
+8.1.2024 9:36:19   nisem mogel zapisati
+8.1.2024 9:36:20   nisem mogel zapisati
+8.1.2024 9:36:22   nisem mogel zapisati
+8.1.2024 9:36:23   nisem mogel zapisati
+8.1.2024 9:36:25   nisem mogel zapisati
+8.1.2024 9:36:26   nisem mogel zapisati
+8.1.2024 9:36:28   nisem mogel zapisati
+8.1.2024 9:36:29   nisem mogel zapisati
+8.1.2024 9:36:31   nisem mogel zapisati
+8.1.2024 9:36:32   nisem mogel zapisati
+8.1.2024 9:36:34   nisem mogel zapisati
+8.1.2024 9:36:35   nisem mogel zapisati
+8.1.2024 9:36:37   nisem mogel zapisati
+8.1.2024 9:36:38   nisem mogel zapisati
+8.1.2024 9:36:40   nisem mogel zapisati
+8.1.2024 9:36:42   nisem mogel zapisati
+8.1.2024 9:36:43   nisem mogel zapisati
+8.1.2024 11:47:54   12.08353.013/00 ni bilo šarže
+8.1.2024 11:48:07   0012.142.112/00 ni bilo šarže
+8.1.2024 11:50:58   nisem mogel zapisati
+8.1.2024 11:51:00   nisem mogel zapisati
+8.1.2024 11:51:01   nisem mogel zapisati
+8.1.2024 11:51:04   nisem mogel zapisati
+8.1.2024 11:51:05   nisem mogel zapisati
+8.1.2024 11:51:08   nisem mogel zapisati
+8.1.2024 11:51:10   nisem mogel zapisati
+8.1.2024 11:51:12   nisem mogel zapisati
+8.1.2024 11:51:13   nisem mogel zapisati
+8.1.2024 11:51:15   nisem mogel zapisati
+8.1.2024 11:51:16   nisem mogel zapisati
+8.1.2024 11:51:18   nisem mogel zapisati
+8.1.2024 11:51:19   nisem mogel zapisati
+8.1.2024 11:51:21   nisem mogel zapisati
+8.1.2024 11:51:23   nisem mogel zapisati
+8.1.2024 11:51:24   nisem mogel zapisati
+8.1.2024 11:51:26   nisem mogel zapisati
+8.1.2024 11:51:28   nisem mogel zapisati
+8.1.2024 11:51:29   nisem mogel zapisati
+8.1.2024 11:51:31   nisem mogel zapisati
+8.1.2024 11:51:33   nisem mogel zapisati
+8.1.2024 11:51:35   nisem mogel zapisati
+8.1.2024 11:51:36   nisem mogel zapisati
+8.1.2024 11:51:38   nisem mogel zapisati
+8.1.2024 11:51:40   nisem mogel zapisati
+8.1.2024 11:51:43   nisem mogel zapisati
+8.1.2024 11:51:45   nisem mogel zapisati
+8.1.2024 11:51:46   nisem mogel zapisati
+8.1.2024 11:51:48   nisem mogel zapisati
+8.1.2024 11:51:49   nisem mogel zapisati
+8.1.2024 11:51:51   nisem mogel zapisati
+8.1.2024 11:51:53   nisem mogel zapisati
+8.1.2024 11:51:54   nisem mogel zapisati
+8.1.2024 11:51:56   nisem mogel zapisati
+8.1.2024 11:51:57   nisem mogel zapisati
+8.1.2024 11:51:59   nisem mogel zapisati
+8.1.2024 11:52:00   nisem mogel zapisati
+8.1.2024 11:52:02   nisem mogel zapisati
+8.1.2024 11:52:04   nisem mogel zapisati
+8.1.2024 11:52:05   nisem mogel zapisati
+8.1.2024 11:52:07   nisem mogel zapisati
+8.1.2024 11:52:08   nisem mogel zapisati
+8.1.2024 11:52:10   nisem mogel zapisati
+8.1.2024 11:52:11   nisem mogel zapisati
+8.1.2024 11:52:13   nisem mogel zapisati
+8.1.2024 11:52:15   nisem mogel zapisati
+8.1.2024 11:52:16   nisem mogel zapisati
+8.1.2024 11:52:18   nisem mogel zapisati
+8.1.2024 11:52:20   nisem mogel zapisati
+8.1.2024 11:52:21   nisem mogel zapisati
+8.1.2024 11:52:23   nisem mogel zapisati
+8.1.2024 11:52:24   nisem mogel zapisati
+8.1.2024 11:52:26   nisem mogel zapisati
+8.1.2024 11:52:27   nisem mogel zapisati
+8.1.2024 11:52:29   nisem mogel zapisati
+8.1.2024 11:52:30   nisem mogel zapisati
+8.1.2024 11:52:32   nisem mogel zapisati
+8.1.2024 11:52:33   nisem mogel zapisati
+8.1.2024 11:52:35   nisem mogel zapisati
+8.1.2024 11:52:39   nisem mogel zapisati
+8.1.2024 11:52:41   nisem mogel zapisati
+8.1.2024 11:52:43   nisem mogel zapisati
+8.1.2024 11:52:44   nisem mogel zapisati
+8.1.2024 11:52:46   nisem mogel zapisati
+8.1.2024 11:52:47   nisem mogel zapisati
+8.1.2024 11:52:49   nisem mogel zapisati
+8.1.2024 11:52:50   nisem mogel zapisati
+8.1.2024 11:52:52   nisem mogel zapisati
+8.1.2024 11:52:54   nisem mogel zapisati
+8.1.2024 11:52:55   nisem mogel zapisati
+8.1.2024 11:52:57   nisem mogel zapisati
+8.1.2024 11:52:59   nisem mogel zapisati
+8.1.2024 11:53:00   nisem mogel zapisati
+8.1.2024 11:53:02   nisem mogel zapisati
+8.1.2024 11:53:04   nisem mogel zapisati
+8.1.2024 11:53:05   nisem mogel zapisati
+8.1.2024 11:53:07   nisem mogel zapisati
+8.1.2024 11:53:08   nisem mogel zapisati
+8.1.2024 11:53:10   nisem mogel zapisati
+8.1.2024 11:53:11   nisem mogel zapisati
+8.1.2024 11:53:13   nisem mogel zapisati
+8.1.2024 11:53:17   nisem mogel zapisati
+8.1.2024 11:53:19   nisem mogel zapisati
+8.1.2024 11:53:20   nisem mogel zapisati
+8.1.2024 11:53:22   nisem mogel zapisati
+8.1.2024 11:53:24   nisem mogel zapisati
+8.1.2024 11:53:25   nisem mogel zapisati
+8.1.2024 11:53:27   nisem mogel zapisati
+8.1.2024 11:53:28   nisem mogel zapisati
+8.1.2024 11:53:30   nisem mogel zapisati
+8.1.2024 11:53:31   nisem mogel zapisati
+8.1.2024 11:53:33   nisem mogel zapisati
+8.1.2024 11:53:35   nisem mogel zapisati
+8.1.2024 11:53:36   nisem mogel zapisati
+8.1.2024 11:53:39   nisem mogel zapisati
+8.1.2024 11:53:42   nisem mogel zapisati
+8.1.2024 11:53:44   nisem mogel zapisati
+8.1.2024 11:53:46   nisem mogel zapisati
+8.1.2024 11:53:47   nisem mogel zapisati
+8.1.2024 11:53:49   nisem mogel zapisati
+8.1.2024 11:53:50   nisem mogel zapisati
+8.1.2024 11:53:52   nisem mogel zapisati
+8.1.2024 11:53:54   nisem mogel zapisati
+8.1.2024 11:53:55   nisem mogel zapisati
+8.1.2024 11:53:57   nisem mogel zapisati
+8.1.2024 11:53:58   nisem mogel zapisati
+8.1.2024 11:54:00   nisem mogel zapisati
+8.1.2024 11:54:01   nisem mogel zapisati
+8.1.2024 11:54:03   nisem mogel zapisati
+8.1.2024 11:54:05   nisem mogel zapisati
+8.1.2024 11:54:06   nisem mogel zapisati
+8.1.2024 11:54:08   nisem mogel zapisati
+8.1.2024 11:54:09   nisem mogel zapisati
+8.1.2024 11:54:12   nisem mogel zapisati
+8.1.2024 11:54:15   nisem mogel zapisati
+8.1.2024 11:54:16   nisem mogel zapisati
+8.1.2024 11:54:18   nisem mogel zapisati
+8.1.2024 11:54:19   nisem mogel zapisati
+8.1.2024 11:54:21   nisem mogel zapisati
+8.1.2024 11:54:23   nisem mogel zapisati
+8.1.2024 11:54:25   nisem mogel zapisati
+8.1.2024 11:54:27   nisem mogel zapisati
+8.1.2024 11:54:28   nisem mogel zapisati
+8.1.2024 11:54:30   nisem mogel zapisati
+8.1.2024 11:54:31   nisem mogel zapisati
+8.1.2024 11:54:36   nisem mogel zapisati
+8.1.2024 11:54:42   nisem mogel zapisati
+8.1.2024 11:54:44   nisem mogel zapisati
+8.1.2024 11:54:46   nisem mogel zapisati
+8.1.2024 11:54:47   nisem mogel zapisati
+8.1.2024 11:54:49   nisem mogel zapisati
+8.1.2024 11:54:51   nisem mogel zapisati
+8.1.2024 11:54:52   nisem mogel zapisati
+8.1.2024 11:54:54   nisem mogel zapisati
+8.1.2024 11:54:56   nisem mogel zapisati
+8.1.2024 11:54:57   nisem mogel zapisati
+8.1.2024 11:54:59   nisem mogel zapisati
+8.1.2024 11:55:01   nisem mogel zapisati
+8.1.2024 11:55:02   nisem mogel zapisati
+8.1.2024 11:55:04   nisem mogel zapisati
+8.1.2024 11:55:05   nisem mogel zapisati
+8.1.2024 11:55:07   nisem mogel zapisati
+8.1.2024 11:55:12   nisem mogel zapisati
+8.1.2024 11:55:13   nisem mogel zapisati
+8.1.2024 11:55:16   nisem mogel zapisati
+8.1.2024 11:55:24   nisem mogel zapisati
+8.1.2024 11:55:25   nisem mogel zapisati
+8.1.2024 11:55:28   nisem mogel zapisati
+8.1.2024 11:55:32   nisem mogel zapisati
+8.1.2024 11:55:34   nisem mogel zapisati
+8.1.2024 11:55:35   nisem mogel zapisati
+8.1.2024 11:55:37   nisem mogel zapisati
+8.1.2024 11:55:39   nisem mogel zapisati
+8.1.2024 11:55:40   nisem mogel zapisati
+8.1.2024 11:55:42   nisem mogel zapisati
+8.1.2024 12:16:48   12.08353.013/00 ni bilo šarže
+8.1.2024 12:17:03   0012.142.112/00 ni bilo šarže
+8.1.2024 12:17:06   nisem mogel zapisati
+8.1.2024 12:17:08   nisem mogel zapisati
+8.1.2024 12:17:10   nisem mogel zapisati
+8.1.2024 12:17:13   nisem mogel zapisati
+8.1.2024 12:17:14   nisem mogel zapisati
+8.1.2024 12:17:16   nisem mogel zapisati
+8.1.2024 12:17:17   nisem mogel zapisati
+8.1.2024 12:17:19   nisem mogel zapisati
+8.1.2024 12:17:20   nisem mogel zapisati
+8.1.2024 12:17:22   nisem mogel zapisati
+8.1.2024 12:17:24   nisem mogel zapisati
+8.1.2024 12:17:25   nisem mogel zapisati
+8.1.2024 12:17:27   nisem mogel zapisati
+8.1.2024 12:17:29   nisem mogel zapisati
+8.1.2024 12:17:30   nisem mogel zapisati
+8.1.2024 12:17:32   nisem mogel zapisati
+8.1.2024 12:17:34   nisem mogel zapisati
+8.1.2024 12:17:35   nisem mogel zapisati
+8.1.2024 12:17:37   nisem mogel zapisati
+8.1.2024 12:17:39   nisem mogel zapisati
+8.1.2024 12:17:40   nisem mogel zapisati
+8.1.2024 12:17:42   nisem mogel zapisati
+8.1.2024 12:17:44   nisem mogel zapisati
+8.1.2024 12:17:46   nisem mogel zapisati
+8.1.2024 12:17:47   nisem mogel zapisati
+8.1.2024 12:17:49   nisem mogel zapisati
+8.1.2024 12:17:51   nisem mogel zapisati
+8.1.2024 12:17:52   nisem mogel zapisati
+8.1.2024 12:17:54   nisem mogel zapisati
+8.1.2024 12:17:56   nisem mogel zapisati
+8.1.2024 12:17:58   nisem mogel zapisati
+8.1.2024 12:18:00   nisem mogel zapisati
+8.1.2024 12:18:02   nisem mogel zapisati
+8.1.2024 12:18:03   nisem mogel zapisati
+8.1.2024 12:18:05   nisem mogel zapisati
+8.1.2024 12:18:07   nisem mogel zapisati
+8.1.2024 12:18:08   nisem mogel zapisati
+8.1.2024 12:18:10   nisem mogel zapisati
+8.1.2024 12:18:12   nisem mogel zapisati
+8.1.2024 12:18:16   nisem mogel zapisati
+8.1.2024 12:18:17   nisem mogel zapisati
+8.1.2024 12:18:19   nisem mogel zapisati
+8.1.2024 12:18:21   nisem mogel zapisati
+8.1.2024 12:18:23   nisem mogel zapisati
+8.1.2024 12:18:25   nisem mogel zapisati
+8.1.2024 12:18:27   nisem mogel zapisati
+8.1.2024 12:18:28   nisem mogel zapisati
+8.1.2024 12:18:30   nisem mogel zapisati
+8.1.2024 12:18:32   nisem mogel zapisati
+8.1.2024 12:18:33   nisem mogel zapisati
+8.1.2024 12:18:35   nisem mogel zapisati
+8.1.2024 12:18:37   nisem mogel zapisati
+8.1.2024 12:18:39   nisem mogel zapisati
+8.1.2024 12:18:40   nisem mogel zapisati
+8.1.2024 12:18:43   nisem mogel zapisati
+8.1.2024 12:18:45   nisem mogel zapisati
+8.1.2024 12:18:47   nisem mogel zapisati
+8.1.2024 12:18:49   nisem mogel zapisati
+8.1.2024 12:18:50   nisem mogel zapisati
+8.1.2024 12:18:52   nisem mogel zapisati
+8.1.2024 12:18:54   nisem mogel zapisati
+8.1.2024 12:18:55   nisem mogel zapisati
+8.1.2024 12:18:57   nisem mogel zapisati
+8.1.2024 12:18:58   nisem mogel zapisati
+8.1.2024 12:19:03   nisem mogel zapisati
+8.1.2024 12:19:04   nisem mogel zapisati
+8.1.2024 12:19:06   nisem mogel zapisati
+8.1.2024 12:19:07   nisem mogel zapisati
+8.1.2024 12:19:09   nisem mogel zapisati
+8.1.2024 12:19:11   nisem mogel zapisati
+8.1.2024 12:19:12   nisem mogel zapisati
+8.1.2024 12:19:14   nisem mogel zapisati
+8.1.2024 12:19:16   nisem mogel zapisati
+8.1.2024 12:19:18   nisem mogel zapisati
+8.1.2024 12:19:20   nisem mogel zapisati
+8.1.2024 12:19:22   nisem mogel zapisati
+8.1.2024 12:19:24   nisem mogel zapisati
+8.1.2024 12:19:25   nisem mogel zapisati
+8.1.2024 12:19:27   nisem mogel zapisati
+8.1.2024 12:19:29   nisem mogel zapisati
+8.1.2024 12:19:30   nisem mogel zapisati
+8.1.2024 12:19:32   nisem mogel zapisati
+8.1.2024 12:19:34   nisem mogel zapisati
+8.1.2024 12:19:36   nisem mogel zapisati
+8.1.2024 12:19:39   nisem mogel zapisati
+8.1.2024 12:19:41   nisem mogel zapisati
+8.1.2024 12:19:42   nisem mogel zapisati
+8.1.2024 12:19:44   nisem mogel zapisati
+8.1.2024 12:19:46   nisem mogel zapisati
+8.1.2024 12:19:47   nisem mogel zapisati
+8.1.2024 12:19:49   nisem mogel zapisati
+8.1.2024 12:19:51   nisem mogel zapisati
+8.1.2024 12:19:52   nisem mogel zapisati
+8.1.2024 12:19:54   nisem mogel zapisati
+8.1.2024 12:19:56   nisem mogel zapisati
+8.1.2024 12:19:58   nisem mogel zapisati
+8.1.2024 12:19:59   nisem mogel zapisati
+8.1.2024 12:20:01   nisem mogel zapisati
+8.1.2024 12:20:03   nisem mogel zapisati
+8.1.2024 12:20:05   nisem mogel zapisati
+8.1.2024 12:20:06   nisem mogel zapisati
+8.1.2024 12:20:08   nisem mogel zapisati
+8.1.2024 12:20:10   nisem mogel zapisati
+8.1.2024 12:20:11   nisem mogel zapisati
+8.1.2024 12:20:13   nisem mogel zapisati
+8.1.2024 12:20:15   nisem mogel zapisati
+8.1.2024 12:20:16   nisem mogel zapisati
+8.1.2024 12:20:18   nisem mogel zapisati
+8.1.2024 12:20:20   nisem mogel zapisati
+8.1.2024 12:20:22   nisem mogel zapisati
+8.1.2024 12:20:24   nisem mogel zapisati
+8.1.2024 12:20:26   nisem mogel zapisati
+8.1.2024 12:20:28   nisem mogel zapisati
+8.1.2024 12:20:29   nisem mogel zapisati
+8.1.2024 12:20:31   nisem mogel zapisati
+8.1.2024 12:20:33   nisem mogel zapisati
+8.1.2024 12:20:34   nisem mogel zapisati
+8.1.2024 12:20:36   nisem mogel zapisati
+8.1.2024 12:20:38   nisem mogel zapisati
+8.1.2024 12:20:39   nisem mogel zapisati
+8.1.2024 12:20:41   nisem mogel zapisati
+8.1.2024 12:20:43   nisem mogel zapisati
+8.1.2024 12:20:45   nisem mogel zapisati
+8.1.2024 12:20:47   nisem mogel zapisati
+8.1.2024 12:20:49   nisem mogel zapisati
+8.1.2024 12:20:50   nisem mogel zapisati
+8.1.2024 12:20:52   nisem mogel zapisati
+8.1.2024 12:20:54   nisem mogel zapisati
+8.1.2024 12:20:55   nisem mogel zapisati
+8.1.2024 12:20:57   nisem mogel zapisati
+8.1.2024 12:20:59   nisem mogel zapisati
+8.1.2024 12:21:01   nisem mogel zapisati
+8.1.2024 12:21:02   nisem mogel zapisati
+8.1.2024 12:21:04   nisem mogel zapisati
+8.1.2024 12:21:06   nisem mogel zapisati
+8.1.2024 12:21:08   nisem mogel zapisati
+8.1.2024 12:21:10   nisem mogel zapisati
+8.1.2024 12:21:12   nisem mogel zapisati
+8.1.2024 12:21:14   nisem mogel zapisati
+8.1.2024 12:21:16   nisem mogel zapisati
+8.1.2024 12:21:17   nisem mogel zapisati
+8.1.2024 12:21:19   nisem mogel zapisati
+8.1.2024 12:21:21   nisem mogel zapisati
+8.1.2024 12:21:22   nisem mogel zapisati
+8.1.2024 12:21:24   nisem mogel zapisati
+8.1.2024 12:21:28   nisem mogel zapisati
+8.1.2024 12:21:30   nisem mogel zapisati
+8.1.2024 12:21:32   nisem mogel zapisati
+8.1.2024 12:21:33   nisem mogel zapisati
+8.1.2024 12:21:35   nisem mogel zapisati
+8.1.2024 12:21:37   nisem mogel zapisati
+8.1.2024 12:21:39   nisem mogel zapisati
+8.1.2024 12:21:41   nisem mogel zapisati
+8.1.2024 12:21:43   nisem mogel zapisati
+8.1.2024 12:21:45   nisem mogel zapisati
+9.1.2024 10:06:35   12.08353.013/00 ni bilo šarže
+9.1.2024 10:06:45   0012.142.112/00 ni bilo šarže
+9.1.2024 10:06:48   nisem mogel zapisati
+9.1.2024 10:06:50   nisem mogel zapisati
+9.1.2024 10:06:51   nisem mogel zapisati
+9.1.2024 10:06:53   nisem mogel zapisati
+9.1.2024 10:06:54   nisem mogel zapisati
+9.1.2024 10:06:56   nisem mogel zapisati
+9.1.2024 10:06:57   nisem mogel zapisati
+9.1.2024 10:06:59   nisem mogel zapisati
+9.1.2024 10:07:00   nisem mogel zapisati
+9.1.2024 10:07:02   nisem mogel zapisati
+9.1.2024 10:07:04   nisem mogel zapisati
+9.1.2024 10:07:05   nisem mogel zapisati
+9.1.2024 10:07:07   nisem mogel zapisati
+9.1.2024 10:07:08   nisem mogel zapisati
+9.1.2024 10:07:10   nisem mogel zapisati
+9.1.2024 10:07:11   nisem mogel zapisati
+9.1.2024 10:07:13   nisem mogel zapisati
+9.1.2024 10:07:14   nisem mogel zapisati
+9.1.2024 10:07:16   nisem mogel zapisati
+9.1.2024 10:07:17   nisem mogel zapisati
+9.1.2024 10:07:19   nisem mogel zapisati
+9.1.2024 10:07:21   nisem mogel zapisati
+9.1.2024 10:07:22   nisem mogel zapisati
+9.1.2024 10:07:24   nisem mogel zapisati
+9.1.2024 10:07:25   nisem mogel zapisati
+9.1.2024 10:07:27   nisem mogel zapisati
+9.1.2024 10:07:28   nisem mogel zapisati
+9.1.2024 10:07:30   nisem mogel zapisati
+9.1.2024 10:07:31   nisem mogel zapisati
+9.1.2024 10:07:33   nisem mogel zapisati
+9.1.2024 10:07:35   nisem mogel zapisati
+9.1.2024 10:07:36   nisem mogel zapisati
+9.1.2024 10:07:38   nisem mogel zapisati
+9.1.2024 10:07:39   nisem mogel zapisati
+9.1.2024 10:07:41   nisem mogel zapisati
+9.1.2024 10:07:42   nisem mogel zapisati
+9.1.2024 10:07:44   nisem mogel zapisati
+9.1.2024 10:07:45   nisem mogel zapisati
+9.1.2024 10:07:47   nisem mogel zapisati
+9.1.2024 10:07:49   nisem mogel zapisati
+9.1.2024 10:07:50   nisem mogel zapisati
+9.1.2024 10:07:52   nisem mogel zapisati
+9.1.2024 10:07:53   nisem mogel zapisati
+9.1.2024 10:07:55   nisem mogel zapisati
+9.1.2024 10:07:56   nisem mogel zapisati
+9.1.2024 10:07:58   nisem mogel zapisati
+9.1.2024 10:07:59   nisem mogel zapisati
+9.1.2024 10:08:01   nisem mogel zapisati
+9.1.2024 10:08:02   nisem mogel zapisati
+9.1.2024 10:08:04   nisem mogel zapisati
+9.1.2024 10:08:05   nisem mogel zapisati
+9.1.2024 10:08:07   nisem mogel zapisati
+9.1.2024 10:08:08   nisem mogel zapisati
+9.1.2024 10:08:10   nisem mogel zapisati
+9.1.2024 10:08:12   nisem mogel zapisati
+9.1.2024 10:08:13   nisem mogel zapisati
+9.1.2024 10:08:16   nisem mogel zapisati
+9.1.2024 10:08:18   nisem mogel zapisati
+9.1.2024 10:08:19   nisem mogel zapisati
+9.1.2024 10:08:21   nisem mogel zapisati
+9.1.2024 10:08:22   nisem mogel zapisati
+9.1.2024 10:08:24   nisem mogel zapisati
+9.1.2024 10:08:27   nisem mogel zapisati
+9.1.2024 10:08:28   nisem mogel zapisati
+9.1.2024 10:08:30   nisem mogel zapisati
+9.1.2024 10:08:31   nisem mogel zapisati
+9.1.2024 10:08:33   nisem mogel zapisati
+9.1.2024 10:08:35   nisem mogel zapisati
+9.1.2024 10:08:37   nisem mogel zapisati
+9.1.2024 10:08:38   nisem mogel zapisati
+9.1.2024 10:08:40   nisem mogel zapisati
+9.1.2024 10:08:41   nisem mogel zapisati
+9.1.2024 10:08:43   nisem mogel zapisati
+9.1.2024 10:08:44   nisem mogel zapisati
+9.1.2024 10:08:46   nisem mogel zapisati
+9.1.2024 10:08:47   nisem mogel zapisati
+9.1.2024 10:08:49   nisem mogel zapisati
+9.1.2024 10:08:50   nisem mogel zapisati
+9.1.2024 10:08:52   nisem mogel zapisati
+9.1.2024 10:08:54   nisem mogel zapisati
+9.1.2024 10:08:55   nisem mogel zapisati
+9.1.2024 10:08:57   nisem mogel zapisati
+9.1.2024 10:08:58   nisem mogel zapisati
+9.1.2024 10:09:00   nisem mogel zapisati
+9.1.2024 10:09:01   nisem mogel zapisati
+9.1.2024 10:09:03   nisem mogel zapisati
+9.1.2024 10:09:05   nisem mogel zapisati
+9.1.2024 10:09:06   nisem mogel zapisati
+9.1.2024 10:09:08   nisem mogel zapisati
+9.1.2024 10:09:09   nisem mogel zapisati
+9.1.2024 10:09:11   nisem mogel zapisati
+9.1.2024 10:09:12   nisem mogel zapisati
+9.1.2024 10:09:14   nisem mogel zapisati
+9.1.2024 10:09:15   nisem mogel zapisati
+9.1.2024 10:09:17   nisem mogel zapisati
+9.1.2024 10:09:19   nisem mogel zapisati
+9.1.2024 10:09:20   nisem mogel zapisati
+9.1.2024 10:09:22   nisem mogel zapisati
+9.1.2024 10:09:23   nisem mogel zapisati
+9.1.2024 10:09:25   nisem mogel zapisati
+9.1.2024 10:09:26   nisem mogel zapisati
+9.1.2024 10:09:28   nisem mogel zapisati
+9.1.2024 10:09:29   nisem mogel zapisati
+9.1.2024 10:09:31   nisem mogel zapisati
+9.1.2024 10:09:33   nisem mogel zapisati
+9.1.2024 10:09:34   nisem mogel zapisati
+9.1.2024 10:09:36   nisem mogel zapisati
+9.1.2024 10:09:37   nisem mogel zapisati
+9.1.2024 10:09:39   nisem mogel zapisati
+9.1.2024 10:09:40   nisem mogel zapisati
+9.1.2024 10:09:42   nisem mogel zapisati
+9.1.2024 10:09:43   nisem mogel zapisati
+9.1.2024 10:09:45   nisem mogel zapisati
+9.1.2024 10:09:46   nisem mogel zapisati
+9.1.2024 10:09:48   nisem mogel zapisati
+9.1.2024 10:09:49   nisem mogel zapisati
+9.1.2024 10:09:51   nisem mogel zapisati
+9.1.2024 10:09:52   nisem mogel zapisati
+9.1.2024 10:09:54   nisem mogel zapisati
+9.1.2024 10:09:56   nisem mogel zapisati
+9.1.2024 10:09:57   nisem mogel zapisati
+9.1.2024 10:09:59   nisem mogel zapisati
+9.1.2024 10:10:00   nisem mogel zapisati
+9.1.2024 10:10:02   nisem mogel zapisati
+9.1.2024 10:10:03   nisem mogel zapisati
+9.1.2024 10:10:05   nisem mogel zapisati
+9.1.2024 10:10:06   nisem mogel zapisati
+9.1.2024 10:10:08   nisem mogel zapisati
+9.1.2024 10:10:09   nisem mogel zapisati
+9.1.2024 10:10:11   nisem mogel zapisati
+9.1.2024 10:10:13   nisem mogel zapisati
+9.1.2024 10:10:14   nisem mogel zapisati
+9.1.2024 10:10:16   nisem mogel zapisati
+9.1.2024 10:10:17   nisem mogel zapisati
+9.1.2024 10:10:19   nisem mogel zapisati
+9.1.2024 10:10:20   nisem mogel zapisati
+9.1.2024 10:10:22   nisem mogel zapisati
+9.1.2024 10:10:23   nisem mogel zapisati
+9.1.2024 10:10:25   nisem mogel zapisati
+9.1.2024 10:10:27   nisem mogel zapisati
+9.1.2024 10:10:28   nisem mogel zapisati
+9.1.2024 10:10:30   nisem mogel zapisati
+9.1.2024 10:10:31   nisem mogel zapisati
+9.1.2024 10:10:33   nisem mogel zapisati
+9.1.2024 10:10:34   nisem mogel zapisati
+9.1.2024 10:10:36   nisem mogel zapisati
+9.1.2024 10:10:37   nisem mogel zapisati
+9.1.2024 10:10:39   nisem mogel zapisati
+9.1.2024 10:10:40   nisem mogel zapisati
+9.1.2024 10:10:42   nisem mogel zapisati
+9.1.2024 10:10:44   nisem mogel zapisati
+9.1.2024 10:10:46   nisem mogel zapisati
+9.1.2024 10:10:47   nisem mogel zapisati
+9.1.2024 10:10:49   nisem mogel zapisati
+9.1.2024 10:10:50   nisem mogel zapisati
+9.1.2024 10:12:25   nisem mogel zapisati
+9.1.2024 10:12:32   nisem mogel zapisati
+9.1.2024 10:12:39   nisem mogel zapisati
+9.1.2024 10:12:45   nisem mogel zapisati
+9.1.2024 10:12:51   nisem mogel zapisati
+9.1.2024 10:13:00   nisem mogel zapisati
+9.1.2024 10:13:02   nisem mogel zapisati
+9.1.2024 10:13:09   nisem mogel zapisati
+9.1.2024 10:13:14   nisem mogel zapisati
+9.1.2024 10:13:20   nisem mogel zapisati
+9.1.2024 10:13:25   nisem mogel zapisati
+9.1.2024 10:13:30   nisem mogel zapisati
+9.1.2024 10:13:35   nisem mogel zapisati
+9.1.2024 10:13:41   nisem mogel zapisati
+9.1.2024 10:13:47   nisem mogel zapisati
+9.1.2024 10:13:51   nisem mogel zapisati
+9.1.2024 10:13:55   nisem mogel zapisati
+9.1.2024 10:14:00   nisem mogel zapisati
+9.1.2024 10:14:05   nisem mogel zapisati
+9.1.2024 10:14:11   nisem mogel zapisati
+9.1.2024 10:14:14   nisem mogel zapisati
+9.1.2024 10:14:21   nisem mogel zapisati
+9.1.2024 10:14:26   nisem mogel zapisati
+9.1.2024 10:14:32   nisem mogel zapisati
+9.1.2024 10:14:39   nisem mogel zapisati
+9.1.2024 10:14:45   nisem mogel zapisati
+9.1.2024 10:14:52   nisem mogel zapisati
+9.1.2024 10:14:57   nisem mogel zapisati
+9.1.2024 10:15:03   nisem mogel zapisati
+9.1.2024 10:15:07   nisem mogel zapisati
+9.1.2024 10:15:13   nisem mogel zapisati
+9.1.2024 10:15:14   nisem mogel zapisati
+9.1.2024 10:15:19   nisem mogel zapisati
+9.1.2024 10:15:23   nisem mogel zapisati
+9.1.2024 10:15:27   nisem mogel zapisati
+9.1.2024 10:15:30   nisem mogel zapisati
+9.1.2024 10:15:34   nisem mogel zapisati
+9.1.2024 10:16:20   nisem mogel zapisati
+9.1.2024 10:16:23   nisem mogel zapisati
+9.1.2024 10:16:26   nisem mogel zapisati
+9.1.2024 10:16:30   nisem mogel zapisati
+9.1.2024 10:16:34   nisem mogel zapisati
+9.1.2024 10:16:35   nisem mogel zapisati
+9.1.2024 10:16:41   nisem mogel zapisati
+9.1.2024 10:16:44   nisem mogel zapisati
+9.1.2024 10:16:49   nisem mogel zapisati
+9.1.2024 10:16:54   nisem mogel zapisati
+9.1.2024 10:17:03   nisem mogel zapisati
+9.1.2024 10:17:06   nisem mogel zapisati
+9.1.2024 10:17:11   nisem mogel zapisati
+9.1.2024 10:17:16   nisem mogel zapisati
+9.1.2024 10:17:21   nisem mogel zapisati
+9.1.2024 10:17:29   nisem mogel zapisati
+9.1.2024 10:17:33   nisem mogel zapisati
+9.1.2024 10:17:40   nisem mogel zapisati
+9.1.2024 10:17:45   nisem mogel zapisati
+9.1.2024 10:17:50   nisem mogel zapisati
+9.1.2024 10:17:55   nisem mogel zapisati
+9.1.2024 10:18:01   nisem mogel zapisati
+9.1.2024 10:18:08   nisem mogel zapisati
+9.1.2024 10:18:13   nisem mogel zapisati
+9.1.2024 10:18:18   nisem mogel zapisati
+9.1.2024 10:18:23   nisem mogel zapisati
+9.1.2024 10:18:29   nisem mogel zapisati
+9.1.2024 10:18:34   nisem mogel zapisati
+9.1.2024 10:18:42   nisem mogel zapisati
+9.1.2024 10:18:45   nisem mogel zapisati
+9.1.2024 10:18:51   nisem mogel zapisati
+9.1.2024 10:18:59   nisem mogel zapisati
+9.1.2024 10:19:05   nisem mogel zapisati
+9.1.2024 10:19:09   nisem mogel zapisati
+9.1.2024 10:19:16   nisem mogel zapisati
+9.1.2024 10:19:23   nisem mogel zapisati
+9.1.2024 10:19:29   nisem mogel zapisati
+9.1.2024 10:19:33   nisem mogel zapisati
+9.1.2024 10:19:37   nisem mogel zapisati
+9.1.2024 10:19:41   nisem mogel zapisati
+9.1.2024 10:19:47   nisem mogel zapisati
+9.1.2024 10:19:51   nisem mogel zapisati
+9.1.2024 10:19:55   nisem mogel zapisati
+9.1.2024 10:20:00   nisem mogel zapisati
+9.1.2024 10:20:04   nisem mogel zapisati
+9.1.2024 10:20:10   nisem mogel zapisati
+9.1.2024 10:20:15   nisem mogel zapisati
+9.1.2024 10:20:21   nisem mogel zapisati
+9.1.2024 10:20:26   nisem mogel zapisati
+9.1.2024 10:20:30   nisem mogel zapisati
+9.1.2024 10:20:35   nisem mogel zapisati
+9.1.2024 10:20:44   nisem mogel zapisati
+9.1.2024 10:20:50   nisem mogel zapisati
+9.1.2024 10:20:54   nisem mogel zapisati
+9.1.2024 10:21:00   nisem mogel zapisati
+11.1.2024 14:37:43   0012.142.112/00 ni bilo šarže
+11.1.2024 14:39:37   12.08353.013/00 ni bilo šarže
+15.3.2024 7:11:05   nisem mogel zapisati

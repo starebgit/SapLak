@@ -1,0 +1,12 @@
+
+**** Trace file opened at 20230921 115644 Srednjeevropski poletni èas  , by SAPLak
+**** Versions SAP-REL 720,0,119 RFC-VER nU 3  MT-SL
+
+
+>>> RfcOpenEx ...
+ Got following connect_param string: 
+   USER=SAPE4D.BLANC CLIENT=101 LANG=SL PASSWD=******* SAPLOGON_ID=E4Q ICCE=1 CODEPAGE=1404 GETSSO2=1 PCS=1 
+<<< RfcOpenEx failed
+
+>TS> Thu Sep 21 11:58:02 2023
+Error in program 'SAPLak': ======> No RFC authorization for function module SUSR_LOGIN_CHECK_RFC.

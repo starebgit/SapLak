@@ -1,0 +1,39 @@
+unit Platekode;
+
+interface
+
+uses
+  Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants, System.Classes, Vcl.Graphics,
+  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, konekt, Data.DB, Data.Win.ADODB,
+  Vcl.Grids, Vcl.DBGrids, Vcl.ExtCtrls;
+
+type
+  TFPlatekode = class(TForm)
+    Panel1: TPanel;
+    Panel2: TPanel;
+    DBGrid1: TDBGrid;
+    DataSource1: TDataSource;
+    ADOQuery1: TADOQuery;
+  private
+    { Private declarations }
+  public
+    procedure pokazi ;
+  end;
+
+var
+  FPlatekode: TFPlatekode;
+
+implementation
+
+{$R *.dfm}
+
+procedure TFPlatekode.pokazi ;
+begin
+  Adoquery1.sql.clear ;
+  Adoquery1.SQL.Add('select * from akpKode') ;
+  Adoquery1.Open ;
+  ShowModal ;
+  Adoquery1.Close ;
+end;
+
+end.

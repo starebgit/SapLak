@@ -1,0 +1,34 @@
+
+**** Trace file opened at 20230707 120637 Srednjeevropski poletni èas  , by SAPLak
+**** Versions SAP-REL 720,0,119 RFC-VER nU 3  MT-SL
+
+
+>>> RfcOpenEx ...
+ Got following connect_param string: 
+   USER=AKDT_RFC CLIENT=100 LANG=SL PASSWD=******* SAPLOGON_ID=E4Q ICCE=1 CODEPAGE=1404 GETSSO2=1 PCS=1 
+<<< RfcOpenEx failed
+
+>TS> Fri Jul 07 12:06:50 2023
+Error in program 'SAPLak': ======> Ime ali geslo ni pravilno (Prosim ponovite prijavo)
+
+**** Trace file opened at 20230707 120650 Srednjeevropski poletni èas  , by SAPLak
+**** Versions SAP-REL 720,0,119 RFC-VER nU 3  MT-SL
+
+
+>>> RfcOpenEx ...
+ Got following connect_param string: 
+   USER=AKDT_RFC CLIENT=100 LANG=SL PASSWD=******* SAPLOGON_ID=E4Q ICCE=1 CODEPAGE=1404 GETSSO2=1 PCS=1 
+<<< RfcOpenEx failed
+
+>TS> Fri Jul 07 12:07:44 2023
+Error in program 'SAPLak': ======> Ime ali geslo ni pravilno (Prosim ponovite prijavo)
+
+**** Trace file opened at 20230707 120744 Srednjeevropski poletni èas  , by SAPLak
+**** Versions SAP-REL 720,0,119 RFC-VER nU 3  MT-SL
+
+
+>>> RfcOpenEx ...
+ Got following connect_param string: 
+   USER=AKDT_RFC CLIENT=100 LANG=SL PASSWD=******* SAPLOGON_ID=E4Q ICCE=1 CODEPAGE=1404 GETSSO2=1 PCS=1 
+<<< RfcOpenEx failed
+

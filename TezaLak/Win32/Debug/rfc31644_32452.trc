@@ -1,0 +1,22 @@
+
+**** Trace file opened at 20230711 083144 Srednjeevropski poletni èas  , by SAPLak
+**** Versions SAP-REL 720,0,119 RFC-VER nU 3  MT-SL
+
+
+>>> RfcOpenEx ...
+ Got following connect_param string: 
+   USER=QMSPOTS_RFC CLIENT=102 LANG=sl PASSWD=******* SYSNR=10 ASHOST=sape4d.blanc-fischer.com ICCE=1 GETSSO2=1 PCS=1 
+<<< RfcOpenEx failed
+
+>TS> Tue Jul 11 08:31:47 2023
+Error in program 'SAPLak': ======> Ime ali geslo ni pravilno (Prosim ponovite prijavo)
+
+**** Trace file opened at 20230711 083147 Srednjeevropski poletni èas  , by SAPLak
+**** Versions SAP-REL 720,0,119 RFC-VER nU 3  MT-SL
+
+
+>>> RfcOpenEx ...
+ Got following connect_param string: 
+   USER=QMSPOTS_RFC CLIENT=102 LANG=sl PASSWD=******* SYSNR=10 ASHOST=sape4d.blanc-fischer.com ICCE=1 GETSSO2=1 PCS=1 
+<<< RfcOpenEx failed
+

@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899.12.30 00:00:00.000.232,=D:\Emb_programi\Plata\TezaLak\Unit1.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.031,=D:\Emb_programi\Plata\TezaLak\Unit1.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.248,D:\Emb_programi\Plata\TezaLak\Unit1.pas=D:\Emb_programi\Plata\TezaLak\samoti.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.147,=D:\Emb_programi\Plata\TezaLak\Unit1.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.205,D:\Emb_programi\Plata\TezaLak\Unit1.dfm=D:\Emb_programi\Plata\TezaLak\sap.dfm</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.779,=D:\Emb_programi\Plata\TezaLak\Unit1.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.321,=D:\Emb_programi\Plata\TezaLak\Unit1.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.205,D:\Emb_programi\Plata\TezaLak\Unit1.pas=D:\Emb_programi\Plata\TezaLak\sap.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.426,D:\Emb_programi\Plata\TezaLak\konekt.dfm=D:\Emb_programi\Plata\TezaLak\Unit1.dfm</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.981,D:\Emb_programi\Plata\TezaLak\Platekode.dfm=D:\Emb_programi\Plata\TezaLak\Unit1.dfm</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.981,D:\Emb_programi\Plata\TezaLak\Platekode.pas=D:\Emb_programi\Plata\TezaLak\Unit1.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.152,=D:\Emb_programi\PTC2\Generic\deklar.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.334,D:\Emb_programi\Plata\TezaLak\Unit1.pas=D:\Emb_programi\Plata\TezaLak\spirala.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.798,=D:\Emb_programi\Plata\TezaLak\Unit1.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.768,=D:\Emb_programi\Plata\TezaLak\Unit1.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.110,D:\Emb_programi\Plata\TezaLak\BazaSam.pas=D:\Emb_programi\Plata\TezaLak\Unit1.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.937,D:\Emb_programi\Plata\TezaLak\zacetek.pas=C:\Users\Ter_kon_robi\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.639,=D:\Emb_programi\PTC2\Generic\VpisPrijava.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.426,D:\Emb_programi\Plata\TezaLak\konekt.pas=D:\Emb_programi\Plata\TezaLak\Unit1.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.110,D:\Emb_programi\Plata\TezaLak\BazaSam.dfm=D:\Emb_programi\Plata\TezaLak\Unit1.dfm</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.937,D:\Emb_programi\Plata\TezaLak\zacetek.dfm=C:\Users\Ter_kon_robi\Documents\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.571,=D:\Emb_programi\PTC2\Generic\PrijavaSAP.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.357,D:\Emb_programi\Plata\TezaLak\lak.pas=D:\Emb_programi\Plata\TezaLak\Unit1.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.357,D:\Emb_programi\Plata\TezaLak\lak.dfm=D:\Emb_programi\Plata\TezaLak\Unit1.dfm</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.334,D:\Emb_programi\Plata\TezaLak\Unit1.dfm=D:\Emb_programi\Plata\TezaLak\spirala.dfm</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.248,D:\Emb_programi\Plata\TezaLak\Unit1.dfm=D:\Emb_programi\Plata\TezaLak\samoti.dfm</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.555,D:\Emb_programi\Plata\TezaLak\SAPLak.dproj=C:\Users\Ter_kon_robi\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.937,=C:\Users\Ter_kon_robi\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.729,=C:\Users\Ter_kon_robi\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.106,=C:\Users\Ter_kon_robi\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+  </Transactions>
+</BorlandProject>
